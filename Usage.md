@@ -1,4 +1,4 @@
-## Daily command
+## Daily command (version 0.3.2 and up)
 
 Get notes from previous work day, to be used during daily standup.
 Will return time entries from the day before, except on Monday, which will return entries from last Friday.
@@ -11,7 +11,7 @@ Will return time entries from the day before, except on Monday, which will retur
 - Yet another task note.
 ```
 
-## List command
+## List command (version 0.3.2 and up)
 
 Get time entries from the current day (by default) or another day.
 
@@ -35,7 +35,7 @@ Programming - Yet another task note.
 Programming - Finish project.
 ```
 
-## Log command
+## Log command (version 0.3.2 and up)
 
 Log entry for the current day, using [FZF](https://github.com/junegunn/fzf)
 
